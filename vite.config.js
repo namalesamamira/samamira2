@@ -25,7 +25,7 @@ function compileLessPlugin() {
 export default defineConfig({
     plugins: [
         laravel({
-            input: ['resources/assets/style.less', 'resources/js/app.js'],
+            input: ['resources/assets/style.less', 'resources/css/app.css', 'resources/js/app.js'],
             refresh: true,
             publicDirectory: 'public_html', // using public-html
         }),

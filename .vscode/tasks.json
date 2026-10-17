@@ -1,0 +1,22 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "Build LESS (style.css & style.min.css)",
+            "command": "npm run build:less",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "type": "shell",
+            "label": "Watch LESS (Auto compile on save)",
+            "command": "npm run watch:less",
+            "isBackground": true,
+            "problemMatcher": []
+        }
+    ]
+}

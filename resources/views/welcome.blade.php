@@ -14,6 +14,12 @@
                         <a href="{{ url('/dashboard') }}">
                             Dashboard
                         </a>
+                        <form method="POST" action="{{ route('logout') }}">
+                            @csrf
+                            <button type="submit" class="underline text-blue-600 hover:text-blue-800">
+                                Log out
+                            </button>
+                        </form>
                     @else
                         <a href="{{ route('login') }}">
                             Log in

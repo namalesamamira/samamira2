@@ -4,22 +4,16 @@
 /.idea
 /.vagrant
 .env
-.htaccess
-.env.backup
-.env.production
-*.sublime-project
-*.sublime-workspace
 *.komodoproject
 /.fleet
 /.idea
-/.vscode
 
 # Ignore node dependency directories.
 /node_modules
 /upload
 
 # Ignore Laravel stuff
-/storage/*.key
+/storage
 /vendor
 /public_html/build
 /public_html/hot

@@ -47,4 +47,20 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+
+    /**
+     * Whether the user has a usable password (as opposed to a social-login-only account).
+     */
+    public function hasPassword(): bool
+    {
+        return ! is_null($this->password);
+    }
+
+    /**
+     * Whether the user has linked a Google account.
+     */
+    public function hasGoogleAccount(): bool
+    {
+        return ! is_null($this->google_id);
+    }
 }
