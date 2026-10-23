@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link href="css/tailwind.css" media="all" type="text/css" rel="stylesheet">
+    <link href="css/tailwind.css?v=<?php echo filemtime(__DIR__ . '/../css/tailwind.css'); ?>" media="all" type="text/css" rel="stylesheet">
 
     <!-- Mobile Menu Styles -->
     <style>
@@ -96,7 +96,7 @@
             width: 100%;
             max-width: 320px;
             height: 100vh;
-            background: linear-gradient(135deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.7) 100%);
+            background: #000000;
             backdrop-filter: blur(8px);
             padding-top: 80px;
             padding-right: 20px;
@@ -177,14 +177,14 @@
             }
             .menuwrapper nav a {
                 padding: 0 !important;
-                color: #a1a1a6 !important;
+                color: #000000 !important;
                 border-bottom: none !important;
                 font-size: 0.875rem !important;
                 opacity: 1 !important;
                 transition: color 0.2s ease;
             }
             .menuwrapper nav a:hover {
-                color: #fcd34d !important;
+                color: #0ea5e9 !important;
             }
             .menuwrapper::after {
                 display: none !important;

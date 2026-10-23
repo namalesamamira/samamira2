@@ -1,15 +1,15 @@
 <?php if (empty($hide_contact_section)): ?>
-<section id="quote" class="relative pt-[104px] pb-24 px-6 border-t border-zinc-800 scroll-mt-28 overflow-hidden">
+<section id="quote" class="relative pt-[104px] pb-24 px-6 border-t border-zinc-200 scroll-mt-28 overflow-hidden">
     <div class="absolute inset-0 -z-10 bg-cover bg-center bg-no-repeat will-change-transform" style="background-image: linear-gradient(rgba(10,10,10,0.72), rgba(10,10,10,0.86)), url('img/Contact Us Pic.jpg'); transform: translate3d(0, 0, 0) scale(1.12);"></div>
-    <div class="max-w-6xl mx-auto bg-brand-card/60 border border-zinc-700/70 rounded-3xl shadow-2xl relative overflow-hidden backdrop-blur-sm">
+    <div class="max-w-6xl mx-auto bg-white/80 backdrop-blur-sm border border-zinc-300/70 rounded-3xl shadow-2xl relative overflow-hidden">
         <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-brand-gold/5 blur-[100px] rounded-full pointer-events-none"></div>
 
         <div class="relative z-10 p-8 md:p-12">
 
             <div class="grid grid-cols-1 lg:grid-cols-10 gap-10">
-            <aside class="lg:col-span-3 lg:pr-8 lg:border-r border-zinc-800/90">
+            <aside class="lg:col-span-3 lg:pr-8 lg:border-r border-zinc-200/90">
                 <h2 class="text-2xl md:text-3xl font-extrabold mb-3 font-serif">Contacts</h2>
-                <p class="text-zinc-400 text-sm md:text-base mb-8">
+                <p class="text-zinc-500 text-sm md:text-base mb-8">
                     Whatsapp the number below, we will respond with a text or call to set up a meeting either in person or online.
 <br>
 
@@ -18,29 +18,29 @@
                 <div class="space-y-6 text-sm">
                     <div>
                         <p class="text-xs uppercase tracking-widest text-zinc-500 font-bold mb-2">Phone</p>
-                        <a href="tel:+254721986873" class="text-zinc-100 hover:text-brand-gold transition">+254 721 986873</a>
+                        <a href="tel:+254721986873" class="text-zinc-800 hover:text-brand-gold transition">+254 721 986873</a>
                     </div>
 
                     <div>
                         <p class="text-xs uppercase tracking-widest text-zinc-500 font-bold mb-2">Emails</p>
-                        <a href="mailto:brian@aqueous.mobi" class="block text-zinc-100 hover:text-brand-gold transition">brian@aqueous.mobi</a>
-                        <a href="mailto:carol@aqueous.mobi" class="block text-zinc-100 hover:text-brand-gold transition mt-1">Carol@aqueous.mobi</a>
+                        <a href="mailto:brian@aqueous.mobi" class="block text-zinc-800 hover:text-brand-gold transition">brian@aqueous.mobi</a>
+                        <a href="mailto:carol@aqueous.mobi" class="block text-zinc-800 hover:text-brand-gold transition mt-1">Carol@aqueous.mobi</a>
                     </div>
 
                     <div>
                         <p class="text-xs uppercase tracking-widest text-zinc-500 font-bold mb-2">Socials</p>
                         <div class="flex flex-wrap gap-3">
-                            <a href="https://www.instagram.com/aqueouskenya" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-700 text-zinc-200 hover:border-brand-gold hover:text-brand-gold transition">
+                            <a href="https://www.instagram.com/aqueouskenya" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 text-zinc-700 hover:border-brand-gold hover:text-brand-gold transition">
                                 <svg alt="Instagram" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
                                     <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.8A3.95 3.95 0 0 0 3.8 7.75v8.5a3.95 3.95 0 0 0 3.95 3.95h8.5a3.95 3.95 0 0 0 3.95-3.95v-8.5a3.95 3.95 0 0 0-3.95-3.95h-8.5zm8.9 1.45a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.8a3.2 3.2 0 1 0 0 6.4 3.2 3.2 0 0 0 0-6.4z"></path>
                                 </svg>
                             </a>
-                            <a href="https://www.facebook.com/AQUEOUS-235584860117/timeline/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-700 text-zinc-200 hover:border-brand-gold hover:text-brand-gold transition">
+                            <a href="https://www.facebook.com/AQUEOUS-235584860117/timeline/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 text-zinc-700 hover:border-brand-gold hover:text-brand-gold transition">
                                 <svg alt="Facebook" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
                                     <path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.1H8.5V14h2.2v8h2.8z"></path>
                                 </svg>
                             </a>
-                            <a href="https://x.com/AQUEOUSKenya" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-700 text-zinc-200 hover:border-brand-gold hover:text-brand-gold transition">
+                            <a href="https://x.com/AQUEOUSKenya" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 text-zinc-700 hover:border-brand-gold hover:text-brand-gold transition">
                                 <svg alt="X" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
                                     <path d="M6.4 8.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM4.9 19V10.3h3V19h-3zm4.8 0V10.3h2.9v1.2h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.7V19h-3v-3.9c0-.9 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V19H9.7z"></path>
                                 </svg>
@@ -53,7 +53,7 @@
             <div class="lg:col-span-7">
                 <div class="mb-10">
                     <h2 class="text-3xl md:text-4xl font-extrabold mb-3 font-serif">Reach Us</h2>
-                    <p class="text-zinc-400 md:text-base">
+                    <p class="text-zinc-500 md:text-base">
                         Fill out your enquiry form below and we will get in touch with you.
                     </p>
                 </div>
@@ -63,30 +63,30 @@
                     <input type="text" name="website" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute; left:-9999px;">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label for="name" class="block text-xs uppercase tracking-wider text-zinc-400 font-bold mb-2">Your Name</label>
-                            <input id="name" name="name" type="text" required placeholder="e.g. Sarah Mwangi" data-error-field="name" class="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-gold transition">
+                            <label for="name" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Your Name</label>
+                            <input id="name" name="name" type="text" required placeholder="e.g. Sarah Mwangi" data-error-field="name" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
                             <p class="mt-2 text-xs text-red-300 hidden" data-error-message="name"></p>
                         </div>
                         <div>
-                            <label for="email" class="block text-xs uppercase tracking-wider text-zinc-400 font-bold mb-2">Email Address</label>
-                            <input id="email" name="email" type="email" required placeholder="you@example.com" data-error-field="email" class="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-gold transition">
+                            <label for="email" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Email Address</label>
+                            <input id="email" name="email" type="email" required placeholder="you@example.com" data-error-field="email" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
                             <p class="mt-2 text-xs text-red-300 hidden" data-error-message="email"></p>
                         </div>
                     </div>
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label for="phone" class="block text-xs uppercase tracking-wider text-zinc-400 font-bold mb-2">Phone Number / WhatsApp</label>
-                            <input id="phone" name="phone" type="text" required placeholder="+254 700 000000" data-error-field="phone" class="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-gold transition">
+                            <label for="phone" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Phone Number / WhatsApp</label>
+                            <input id="phone" name="phone" type="text" required placeholder="+254 700 000000" data-error-field="phone" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
                             <p class="mt-2 text-xs text-red-300 hidden" data-error-message="phone"></p>
                         </div>
                         <div>
-                            <label for="subject" class="block text-xs uppercase tracking-wider text-zinc-400 font-bold mb-2">Subject</label>
-                            <input id="subject" name="subject" type="text" class="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-gold transition">
+                            <label for="subject" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Subject</label>
+                            <input id="subject" name="subject" type="text" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
                         </div>
                     </div>
                     <div>
-                        <label for="message" class="block text-xs uppercase tracking-wider text-zinc-400 font-bold mb-2">Message</label>
-                        <textarea id="message" name="message" rows="4" required data-error-field="message" class="w-full bg-zinc-900 border border-zinc-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-gold transition"></textarea>
+                        <label for="message" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Message</label>
+                        <textarea id="message" name="message" rows="4" required data-error-field="message" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition"></textarea>
                         <p class="mt-2 text-xs text-red-300 hidden" data-error-message="message"></p>
                     </div>
                     <div id="form-message" class="hidden rounded-xl border px-4 py-3 text-sm" aria-live="polite"></div>
@@ -107,11 +107,11 @@
 <?php endif; ?>
 
 <?php if (empty($hide_quote2_section)): ?>
-<section id="quote2" class="relative py-24 px-6 overflow-hidden bg-gradient-to-br from-zinc-800 to-zinc-950">
+<section id="quote2" class="relative py-24 px-6 overflow-hidden bg-gradient-to-br from-zinc-200 to-white">
     <div class="absolute inset-0 -z-10"></div>
     <div class="max-w-4xl mx-auto text-center">
         <h2 class="text-3xl md:text-5xl font-extrabold font-serif mb-6">Ready to Plan Your Event?</h2>
-        <p class="text-lg text-zinc-300 mb-10">Share your event details with us and receive a customized quote tailored to your needs.</p>
+        <p class="text-lg text-zinc-600 mb-10">Share your event details with us and receive a customized quote tailored to your needs.</p>
         <a href="quote.php" class="inline-block bg-brand-gold hover:bg-amber-400 text-brand-dark px-8 py-4 rounded-xl font-extrabold text-base transition shadow-xl shadow-sky-500/20 hover:shadow-amber-500/20">
             Share Event Details, receive a Quote
         </a>
@@ -124,7 +124,7 @@
 // TODO: read site name from env file.
 $footerSiteName = isset($site_name) ? $site_name : 'Aqueous';
 ?>
-    <small class="block text-zinc-400 text-sm tracking-wide">&copy; <?php echo date("Y"); ?> <?php echo htmlspecialchars($footerSiteName); ?>. All rights reserved.</small>
+    <small class="block text-zinc-500 text-sm tracking-wide">&copy; <?php echo date("Y"); ?> <?php echo htmlspecialchars($footerSiteName); ?>. All rights reserved.</small>
 </footer>
 <script src='js/jquery.min.js'></script>
 <script src='js/jquery.validate.min.js'></script>
@@ -185,7 +185,7 @@ $footerSiteName = isset($site_name) ? $site_name : 'Aqueous';
 
                         field.classList.toggle('border-red-500', hasError);
                         field.classList.toggle('focus:border-red-500', hasError);
-                        field.classList.toggle('border-zinc-700', !hasError);
+                        field.classList.toggle('border-zinc-300', !hasError);
                         field.setAttribute('aria-invalid', hasError ? 'true' : 'false');
 
                         if (errorNode) {
