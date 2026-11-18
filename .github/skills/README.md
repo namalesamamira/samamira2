@@ -1,0 +1,71 @@
+# Project AI skills
+
+These are workspace-scoped maintenance workflows for AI coding assistants.
+Each skill has a `SKILL.md` with a discovery description and a step-by-step
+procedure. Compatible agents load the relevant skill on demand rather than
+loading all project documentation for every task.
+
+| Skill | Use it for |
+| --- | --- |
+| [samamira-agentic](./samamira-agentic/SKILL.md) | Approved issue-to-PR work, candidate task discovery, and independent review summaries before the user's final decision |
+| [samamira-maintenance](./samamira-maintenance/SKILL.md) | Local runtime, Docker, Vite builds, dependencies, caches, and diagnosing environment failures |
+| [samamira-testing](./samamira-testing/SKILL.md) | Focused PHPUnit, Playwright, Node tests, formatting, and regression validation |
+| [samamira-blog](./samamira-blog/SKILL.md) | Blog CRUD, Tabler, APIs, roles, navigation trees, uploads, main images, and image resizing |
+| [samamira-database](./samamira-database/SKILL.md) | Additive migrations, database checks, backups, and explicitly requested restores |
+
+## Using the skills
+
+1. Open this repository as your VS Code workspace and use Copilot's agent chat.
+2. Enable Agent Skills if required by your installed version.
+3. Give the agent a normal maintenance task. A compatible client discovers the
+   skill's `name` and `description`, then loads its full workflow when the task
+   matches. The entire folder is not added to every chat message.
+4. For predictable selection, explicitly name the skill in your request. You
+   do not need to copy its contents into the conversation.
+
+Examples:
+
+- "Use samamira-agentic to implement this approved issue and prepare a draft PR. Do not merge or deploy."
+- "In a separate reviewer session, use samamira-agentic to review this PR's latest commit and summarize the changes, test evidence and risks for me."
+- "Use samamira-maintenance to diagnose why the local application is not loading."
+- "Use samamira-testing to test the blog image ordering change."
+- "Use samamira-blog to add an image size and verify rebuilding."
+- "Use samamira-database to prepare a non-destructive schema migration."
+
+When your client exposes skills as slash commands, type `/` and select
+`samamira-agentic`, `samamira-maintenance`, `samamira-testing`, `samamira-blog`, or
+`samamira-database`. Slash-command availability depends on the client/version;
+explicitly naming the skill is an alternative.
+
+For a combined change, ask the agent to use the blog skill for implementation
+and the testing skill for verification. The database skill is relevant if a
+schema migration is needed. The workflows tell the agent which existing files,
+commands, safety checks, and tests to use; they are not executable automation.
+
+If a skill is not discovered, check that the repository is the open workspace,
+that the client supports workspace Agent Skills, and that the file remains at
+`.github/skills/<name>/SKILL.md` with valid frontmatter. After creating or
+changing skills, start a new chat or reload the workspace if your client does
+not refresh discovery automatically. An agent without skill discovery can
+still be told to read the relevant `SKILL.md` directly.
+
+This folder does not install an extension, start services, grant command
+permissions, or authorize destructive operations.
+The agentic skill also does not create a scheduler or independent reviewer.
+Arrange review in a separate session or supported integration; the user retains
+final merge and release authority.
+
+## Keeping the skills current
+
+- Treat [the application README](../../README.md), source code, and
+  [package scripts](../../package.json) as the current evidence; verify them
+  before running a workflow.
+- Keep always-on repository guidance in
+  [copilot-instructions.md](../copilot-instructions.md). Skills provide
+  task-specific procedures, not a second copy of that guidance.
+- Update the relevant skill when routes, services, commands, or storage
+  contracts change.
+- Keep names identical to folder names and include a meaningful YAML
+  `description` in every `SKILL.md`.
+- Do not add credentials, database dumps, uploaded images, or machine-specific
+  environment values to these files.

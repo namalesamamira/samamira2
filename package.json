@@ -12,7 +12,7 @@
         "permissions:fix": "docker compose run --rm --no-deps -u root php-apache sh -lc 'mkdir -p storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache config && touch apache.error.log apache.access.log php.error.log && chown -R \"${UID:-1000}:${GID:-1000}\" storage bootstrap/cache config apache.error.log apache.access.log php.error.log && chmod -R u+w storage bootstrap/cache config'",
         "backup:db": "mkdir -p backups && docker compose exec -T mysql sh -c 'exec mysqldump -u \"$MYSQL_USER\" -p\"$MYSQL_PASSWORD\" \"$MYSQL_DATABASE\"' > backups/database-$(date +%F-%H%M%S).sql",
         "restore": "node node/restore-backup.js",
-        "upgrade:laravel": "composer update laravel/framework --with-all-dependencies && php artisan optimize:clear && php artisan config:clear && php artisan route:clear && php artisan view:clear",
+        "upgrade:laravel": "docker compose exec -e COMPOSER_HOME=/var/www/html/storage/.composer php-apache sh -lc 'mkdir -p \"$COMPOSER_HOME\" && composer update laravel/framework --with-all-dependencies && php artisan optimize:clear && php artisan config:clear && php artisan route:clear && php artisan view:clear'",
         "upgrade:npm": "npm outdated && npm install",
         "upgrade:all": "npm run upgrade:laravel && npm run upgrade:npm",
         "format": "prettier --write \"resources/**/*.{js,vue,css}\"",
@@ -64,5 +64,9 @@
         "ts-node": "^10.8.2",
         "vite": "^4.0.0",
         "vue-tsc": "^3.3.11"
+    },
+    "dependencies": {
+        "@tabler/core": "^1.4.0",
+        "sortablejs": "^1.15.7"
     }
 }

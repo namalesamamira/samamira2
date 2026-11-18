@@ -42,7 +42,7 @@
                             </a>
                             <a href="https://x.com/AQUEOUSKenya" target="_blank" rel="noopener noreferrer" aria-label="X" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-zinc-300 text-zinc-700 hover:border-brand-gold hover:text-brand-gold transition">
                                 <svg alt="X" viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
-                                    <path d="M6.4 8.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6zM4.9 19V10.3h3V19h-3zm4.8 0V10.3h2.9v1.2h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.7V19h-3v-3.9c0-.9 0-2.2-1.4-2.2s-1.6 1-1.6 2.1V19H9.7z"></path>
+                                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
                                 </svg>
                             </a>
                         </div>
@@ -64,7 +64,7 @@
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
                             <label for="name" class="block text-xs uppercase tracking-wider text-zinc-500 font-bold mb-2">Your Name</label>
-                            <input id="name" name="name" type="text" required placeholder="e.g. Sarah Mwangi" data-error-field="name" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
+                            <input id="name" name="name" type="text" required placeholder="e.g. Denzel Washington" data-error-field="name" class="w-full bg-zinc-100 border border-zinc-300 rounded-xl px-4 py-3 text-zinc-800 focus:outline-none focus:border-brand-gold transition">
                             <p class="mt-2 text-xs text-red-300 hidden" data-error-message="name"></p>
                         </div>
                         <div>
@@ -113,7 +113,7 @@
         <h2 class="text-3xl md:text-5xl font-extrabold font-serif mb-6">Ready to Plan Your Event?</h2>
         <p class="text-lg text-zinc-600 mb-10">Share your event details with us and receive a customized quote tailored to your needs.</p>
         <a href="quote.php" class="inline-block bg-brand-gold hover:bg-amber-400 text-brand-dark px-8 py-4 rounded-xl font-extrabold text-base transition shadow-xl shadow-sky-500/20 hover:shadow-amber-500/20">
-            Share Event Details, receive a Quote
+            Share your vision, receive a quote 
         </a>
     </div>
 </section>

@@ -8,7 +8,7 @@
         </div>
         <div class="menuwrapper <?php echo (!empty($hide_header_nav) ? 'hidden' : ''); ?>">
             <nav aria-label="Primary Navigation">
-                <a href="<?php echo $is_homepage ? '' : 'index.php'; ?>#services">Bar Services</a>
+                <a href="bar-services.php">Bar Services</a>
                 <a href="catering.php">Catering</a>
                 <a href="the-basics.php">The Basics</a>
                 <a href="event-management.php">Full Service Event Management</a>

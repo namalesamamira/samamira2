@@ -31,7 +31,7 @@ include "includes/head.php";
             </p>
             <div class="flex flex-col sm:flex-row justify-center gap-4">
                 <a href="quote.php" class="bg-brand-gold hover:bg-amber-400 text-brand-dark px-8 py-4 rounded-xl font-extrabold text-base transition shadow-xl shadow-sky-500/20 hover:shadow-amber-500/20">
-                    Share Event Details, receive a Quote
+                    Share your vision, receive a quote 
                 </a>
                 <!-- <a href="#gallery" class="bg-zinc-200/80 hover:bg-zinc-200 text-zinc-800 border border-zinc-300 px-8 py-4 rounded-xl font-bold text-base transition">
                     View Bar &amp; Food
@@ -43,7 +43,10 @@ include "includes/head.php";
     <section id="stats" class="border-y border-zinc-200 bg-brand-card/50 py-16 px-6 scroll-mt-28">
         <div class="max-w-5xl mx-auto text-center">
             <p class="text-xl md:text-2xl leading-relaxed text-zinc-800 font-light">
-                Aqueous’ unique selling point is that with 15+ years of experience we can advise you on how events normally transpire and you can make your decisions from an informed standpoint.
+                Aqueous’ unique selling point is that with 15+ years of experience we can advise you on how events normally transpire and you can make your decisions from an informed standpoint. 
+                <br>
+                <br>
+                Every single event is different.  Share your vision, we’ll send back menus and quote. 
             </p>
         </div>
     </section>
@@ -54,11 +57,11 @@ include "includes/head.php";
         <div class="relative z-10 max-w-7xl mx-auto py-24 px-6">
             <h2 class="text-3xl md:text-5xl font-extrabold font-serif text-center text-white mb-12">What We Do</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div class="bg-brand-card/80 border border-zinc-200 p-8 rounded-3xl hover:border-brand-gold/50 transition group backdrop-blur-sm">
+                <a href="bar-services.php" class="block bg-brand-card/80 border border-zinc-200 p-8 rounded-3xl hover:border-brand-gold/50 transition group backdrop-blur-sm">
                     <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-brand-gold font-black text-xl mb-6 group-hover:scale-110 transition">01</div>
                     <h3 class="text-2xl font-bold mb-3 text-zinc-800">Bar Services</h3>
                     <p class="text-zinc-800 leading-relaxed font-light">Custom mobile bars stocked with premium beverages, expert mixologists, and bespoke drink menus designed for your crowd.</p>
-                </div>
+                </a>
                 <a href="catering.php" class="block bg-brand-card/80 border border-zinc-200 p-8 rounded-3xl hover:border-brand-gold/50 transition group backdrop-blur-sm">
                     <div class="w-12 h-12 bg-white rounded-2xl flex items-center justify-center text-brand-gold font-black text-xl mb-6 group-hover:scale-110 transition">02</div>
                     <h3 class="text-2xl font-bold mb-3 text-zinc-800">Catering</h3>

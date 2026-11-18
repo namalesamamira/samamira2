@@ -15,9 +15,15 @@ include "includes/head.php";
     <section id="gallery" class="pt-36 pb-24 px-6 max-w-7xl mx-auto scroll-mt-28">
         <div class="text-center mb-16">
             <p class="text-brand-gold uppercase tracking-widest text-xs font-bold mb-3">Catering</p>
-            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 font-serif">Craft Cocktails &amp; Gourmet Bites</h1>
+            <h1 class="text-3xl md:text-5xl font-extrabold mb-4 font-serif">Aqueous Culinary has range</h1>
             <p class="text-zinc-500 max-w-xl mx-auto">
-                Aqueous offers a healthy range of cuisines styles that are suited to corporate events, private parties & weddings. Choose between:
+                Choose one or combine our food styles for your event. Our food services are best suited to:
+                corporate entertainment, private parties, weddings &amp; VIP sections in concerts.
+                <br>
+                <br>                
+                <a href="quote.php" class="inline-block bg-brand-gold hover:bg-amber-400 text-brand-dark px-8 py-4 rounded-xl font-extrabold text-base transition shadow-xl shadow-sky-500/20 hover:shadow-amber-500/20">
+                    Share your vision, receive a quote 
+                </a>
             </p>
         </div>
 
@@ -63,7 +69,9 @@ currently enjoyed as a feature station in all types of events.
                 <div class="relative p-8 z-10 flex h-full items-end">
                     <div class="w-full min-h-[130px] pt-2">
                         <h3 class="text-2xl font-bold text-zinc-800 mt-1">Tacos</h3>
-                        <p class="text-zinc-800 mt-2 font-light">Mexican street food with an African touch. <br> This service became so popular we had to design an identity for it</p>
+                        <p class="text-zinc-800 mt-2 font-light">
+                            Perfect for afternoon get togethers or late night bites at weddings. 
+                        </p>
                     </div>
                 </div>
             </div>
@@ -73,9 +81,16 @@ currently enjoyed as a feature station in all types of events.
                 <div class="absolute inset-0 bg-gradient-to-t from-white via-white/40 to-transparent"></div>
                 <div class="relative p-8 z-10 flex h-full items-end">
                     <div class="w-full min-h-[130px] pt-2">
-                        <h3 class="text-2xl font-bold text-zinc-800 mt-1">Just Drinks</h3>
-                        <p class="text-zinc-800 mt-2 font-light">When the event requires just liquid and some ice, we can deliver for you.
-</p>
+                        <h3 class="text-2xl font-bold text-zinc-800 mt-1">Buffet</h3>
+                        <p class="text-zinc-800 mt-2 font-light">
+                            Our buffets are tailored to suit the needs of your event style. 
+                            <br>Choose between: <br>
+                            <ul>
+                            <li>Pan African Buffet experience </li>
+                            <li>The Best of Kenya buffet experience </li>
+                            <li>World Buffet experience </li>
+                            </ul>
+                        </p>
                     </div>
                 </div>
             </div>

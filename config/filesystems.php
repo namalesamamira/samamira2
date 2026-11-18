@@ -30,6 +30,12 @@ return [
 
     'disks' => [
 
+        'blog-images' => [
+            'driver' => 'local',
+            'root' => env('BLOG_IMAGE_ROOT', public_path('img')),
+            'throw' => true,
+        ],
+
         'local' => [
             'driver' => 'local',
             'root' => storage_path('app/private'),

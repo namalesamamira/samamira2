@@ -19,6 +19,10 @@
 /public_html/hot
 /public_html/storage
 /public_html/img/content
+/public_html/img/full/
+/public_html/img/thumb/
+/public_html/img/medium/
+/public_html/img/large/
 .phpunit.result.cache
 Homestead.json
 Homestead.yaml
