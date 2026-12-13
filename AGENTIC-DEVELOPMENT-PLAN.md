@@ -187,6 +187,10 @@ PR URL, and current full commit SHA. Start one implementation task at a time.
    [implementation handoff](.github/skills/samamira-agentic/SKILL.md#implementation-handoff),
    or an explicit blocker/local handoff if publishing is unavailable. Record
    its actual URL and latest head SHA as `<PR_URL>` and `<HEAD_SHA>`.
+   For this authorized publishing stage, use
+   [samamira-github-handoff](.github/skills/samamira-github-handoff/SKILL.md)
+   to reuse an existing task PR, follow templates, verify remote state and
+   adapt the canonical handoff without repeating the full report.
 
 4. **Review (separate, read-only reviewer session).** Start a genuinely new
    reviewer session with read-only code/CI access, not another prompt to the
