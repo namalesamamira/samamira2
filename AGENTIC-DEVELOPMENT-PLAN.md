@@ -156,6 +156,16 @@ PR URL, and current full commit SHA. Start one implementation task at a time.
    frontmatter. Agent-created formatting is convenient, not scope approval.
    Record the actual issue URL as `<ISSUE_URL>`.
 
+   After successful approved issue creation, use
+   [samamira-future-tasks](.github/skills/samamira-future-tasks/SKILL.md) for
+   necessary out-of-scope reminders, with the copyable prompt in the
+   [skills guide](.github/skills/README.md#using-the-skills). Authorize TODO
+   persistence separately through an isolated task branch and PR; discovery
+   and independent review remain read-only. Return the created issue, added
+   entries and persistence status. Reuse the issue on retry; failed or
+   unapproved creation means no TODO update. Reminders neither authorize
+   implementation nor require separate follow-up issues.
+
 3. **Implement (new implementation session).** Start a fresh session using an
    entry point above. If using issue assignment, put this guidance in its
    optional prompt rather than also starting a manual implementation session:

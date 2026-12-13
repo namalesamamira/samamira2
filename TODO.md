@@ -90,3 +90,9 @@ TODO - Blog Implementation
 - [ ] Add authorization checks for post ownership
 - [ ] Validate menu items URLs
 - [ ] Add rate limiting for public blog access
+
+## Agentic workflow
+- [ ] Add an agentic issue template
+- [ ] Add minimal GitHub Actions CI
+- [ ] Add agent-state labels
+- [ ] Verify and configure default-branch protection

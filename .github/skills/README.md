@@ -8,6 +8,7 @@ loading all project documentation for every task.
 | Skill | Use it for |
 | --- | --- |
 | [samamira-agentic](./samamira-agentic/SKILL.md) | Approved issue-to-PR work, candidate task discovery, and independent review summaries before the user's final decision |
+| [samamira-future-tasks](./samamira-future-tasks/SKILL.md) | Evidence-backed deferred-work reminders in root TODO.md after approved issue creation, with separately authorized branch/PR persistence |
 | [samamira-maintenance](./samamira-maintenance/SKILL.md) | Local runtime, Docker, Vite builds, dependencies, caches, and diagnosing environment failures |
 | [samamira-testing](./samamira-testing/SKILL.md) | Focused PHPUnit, Playwright, Node tests, formatting, and regression validation |
 | [samamira-blog](./samamira-blog/SKILL.md) | Blog CRUD, Tabler, APIs, roles, navigation trees, uploads, main images, and image resizing |
@@ -26,6 +27,7 @@ loading all project documentation for every task.
 Examples:
 
 - "Use samamira-agentic to implement this approved issue and prepare a draft PR. Do not merge or deploy."
+- "Use samamira-future-tasks after successful creation of approved issue <ISSUE_URL>. Reuse that issue; capture only necessary out-of-scope follow-ups. I authorize brief root TODO.md additions in an isolated task checkout/branch and publication through a draft PR. Return the created issue, exact added entries, and persistence status. Do not implement follow-ups or create their issues."
 - "In a separate reviewer session, use samamira-agentic to review this PR's latest commit and summarize the changes, test evidence and risks for me."
 - "Use samamira-maintenance to diagnose why the local application is not loading."
 - "Use samamira-testing to test the blog image ordering change."
@@ -33,8 +35,9 @@ Examples:
 - "Use samamira-database to prepare a non-destructive schema migration."
 
 When your client exposes skills as slash commands, type `/` and select
-`samamira-agentic`, `samamira-maintenance`, `samamira-testing`, `samamira-blog`, or
-`samamira-database`. Slash-command availability depends on the client/version;
+`samamira-agentic`, `samamira-future-tasks`, `samamira-maintenance`,
+`samamira-testing`, `samamira-blog`, or `samamira-database`.
+Slash-command availability depends on the client/version;
 explicitly naming the skill is an alternative.
 
 For a combined change, ask the agent to use the blog skill for implementation
@@ -54,6 +57,9 @@ permissions, or authorize destructive operations.
 The agentic skill also does not create a scheduler or independent reviewer.
 Arrange review in a separate session or supported integration; the user retains
 final merge and release authority.
+Future-task capture is a separately authorized post-issue persistence step,
+not part of read-only discovery or independent review. TODO reminders do not
+authorize implementation or require separate issues for every entry.
 
 ## Keeping the skills current
 

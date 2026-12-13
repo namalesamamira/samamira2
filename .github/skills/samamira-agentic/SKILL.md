@@ -49,6 +49,18 @@ integrations. A skill invocation alone does not create an independent reviewer.
    budgets. Default to one active implementation task; do not create an endless
    work loop or keep retrying a blocked task.
 
+### Post-issue future-work handoff
+
+After approval and successful creation of the selected issue, hand necessary
+out-of-scope discoveries to
+[samamira-future-tasks](../samamira-future-tasks/SKILL.md). Reuse the created issue
+on resumption. Its TODO update is a separate, explicitly authorized persistence
+step through an isolated task branch and PR, not part of read-only discovery or
+independent review. If creation is unapproved or fails, do not update TODO.
+Return that skill's handoff identifying the created issue, exact added entries
+and actual persistence status, including partial failures. Recording reminders
+does not authorize implementing them or creating issues for every follow-up.
+
 ## Implementation: approved issue to reviewable PR
 
 1. Confirm the approved issue, observable acceptance criteria, allowed scope,
