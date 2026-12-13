@@ -91,10 +91,14 @@ does not authorize implementing them or creating issues for every follow-up.
    Stop and ask if the task needs a product decision, unsafe data operation,
    external hosting change or greater permissions.
 8. If the task authorizes commits, pushes and a PR, include only task-owned files
-   and changes. Follow repository commit conventions and link the issue. Open
+   and changes. Use [samamira-github-handoff](../samamira-github-handoff/SKILL.md)
+   for template inspection, existing-PR reuse, publication and remote verification.
+   Follow repository commit conventions and link the issue. Open
    a draft PR while checks, decisions or required independent review are pending.
    Otherwise provide a local handoff without claiming a PR exists.
-9. Provide the implementation handoff below. Request independent review through
+9. Assemble the implementation handoff below once; adapt it to the PR template
+   and concise final response without repeating the full report.
+   Request independent review through
    the supported integration when authorized. If unavailable, say review is
    pending and give the user a separate-session reviewer request; do not pretend
    your own self-check fulfills that stage.

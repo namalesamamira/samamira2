@@ -8,6 +8,7 @@ loading all project documentation for every task.
 | Skill | Use it for |
 | --- | --- |
 | [samamira-agentic](./samamira-agentic/SKILL.md) | Approved issue-to-PR work, candidate task discovery, and independent review summaries before the user's final decision |
+| [samamira-github-handoff](./samamira-github-handoff/SKILL.md) | Explicitly authorized task-branch publication, draft PR reuse/preparation, remote verification, and concise implementation handoff |
 | [samamira-docs](./samamira-docs/SKILL.md) | Focused documentation edits, links/anchors, copyable examples, workflow dry-walks, and compact acceptance evidence |
 | [samamira-future-tasks](./samamira-future-tasks/SKILL.md) | Evidence-backed deferred-work reminders in root TODO.md after approved issue creation, with separately authorized branch/PR persistence |
 | [samamira-maintenance](./samamira-maintenance/SKILL.md) | Local runtime, Docker, Vite builds, dependencies, caches, and diagnosing environment failures |
@@ -28,6 +29,7 @@ loading all project documentation for every task.
 Examples:
 
 - "Use samamira-agentic to implement this approved issue and prepare a draft PR. Do not merge or deploy."
+- "Use samamira-github-handoff with samamira-agentic for approved issue <ISSUE_URL>, trusted base <BASE_BRANCH>, and isolated task branch <TASK_BRANCH>. I authorize committing/pushing task-owned changes and creating/updating a linked draft PR. Inspect templates and existing PRs, verify remote state and scope, reuse the canonical handoff, and prepare a separate-session reviewer request. Do not dispatch review, approve, merge, tag, or deploy."
 - "Use samamira-docs with samamira-agentic to implement approved documentation issue <ISSUE_URL>. Edit only its approved scope, validate links and examples, and dry-walk instructions without executing mutating examples. Return compact acceptance mapping, actual checks and limitations. Keep independent review separate. Do not merge or deploy."
 - "Use samamira-future-tasks after successful creation of approved issue <ISSUE_URL>. Reuse that issue; capture only necessary out-of-scope follow-ups. I authorize brief root TODO.md additions in an isolated task checkout/branch and publication through a draft PR. Return the created issue, exact added entries, and persistence status. Do not implement follow-ups or create their issues."
 - "In a separate reviewer session, use samamira-agentic to review this PR's latest commit and summarize the changes, test evidence and risks for me."
@@ -38,9 +40,12 @@ Examples:
 
 For the documentation example, replace `<ISSUE_URL>` with the approved issue's
 actual URL before submitting. Documentation self-checks are not independent review.
+For the GitHub handoff example, also replace `<BASE_BRANCH>` and `<TASK_BRANCH>`
+with the trusted base and existing isolated task branch; use the approved issue's
+actual URL for `<ISSUE_URL>`. Submit only if you authorize the stated writes.
 
 When your client exposes skills as slash commands, type `/` and select
-`samamira-agentic`, `samamira-docs`, `samamira-future-tasks`, `samamira-maintenance`,
+`samamira-agentic`, `samamira-github-handoff`, `samamira-docs`, `samamira-future-tasks`, `samamira-maintenance`,
 `samamira-testing`, `samamira-blog`, or `samamira-database`.
 Slash-command availability depends on the client/version;
 explicitly naming the skill is an alternative.
