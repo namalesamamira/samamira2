@@ -1,6 +1,6 @@
 ---
 name: samamira-blog
-description: 'Maintain Samamira blog posts, the Tabler management table, public blog/API visibility, category and menu trees, role permissions, image uploads and preview ordering, main-image selection, or configurable image resizing and rebuild progress.'
+description: 'Maintain Samamira blog posts, Tabler administration, public blog/API visibility, category/menu trees and roles. Use for search, archives, RSS/sitemap/SEO, Markdown previews, comment moderation, media-library metadata/cleanup, image uploads and ordering, main-image selection, or image resizing and rebuild progress.'
 ---
 
 # Samamira blog and image maintenance

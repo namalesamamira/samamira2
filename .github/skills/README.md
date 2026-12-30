@@ -5,16 +5,9 @@ Each skill has a `SKILL.md` with a discovery description and a step-by-step
 procedure. Compatible agents load the relevant skill on demand rather than
 loading all project documentation for every task.
 
-| Skill | Use it for |
-| --- | --- |
-| [samamira-agentic](./samamira-agentic/SKILL.md) | Approved issue-to-PR work, candidate task discovery, and independent review summaries before the user's final decision |
-| [samamira-github-handoff](./samamira-github-handoff/SKILL.md) | Explicitly authorized task-branch publication, draft PR reuse/preparation, remote verification, and concise implementation handoff |
-| [samamira-docs](./samamira-docs/SKILL.md) | Focused documentation edits, links/anchors, copyable examples, workflow dry-walks, and compact acceptance evidence |
-| [samamira-future-tasks](./samamira-future-tasks/SKILL.md) | Evidence-backed deferred-work reminders in root TODO.md after approved issue creation, with separately authorized branch/PR persistence |
-| [samamira-maintenance](./samamira-maintenance/SKILL.md) | Local runtime, Docker, Vite builds, dependencies, caches, and diagnosing environment failures |
-| [samamira-testing](./samamira-testing/SKILL.md) | Focused PHPUnit, Playwright, Node tests, formatting, and regression validation |
-| [samamira-blog](./samamira-blog/SKILL.md) | Blog CRUD, Tabler, APIs, roles, navigation trees, uploads, main images, and image resizing |
-| [samamira-database](./samamira-database/SKILL.md) | Additive migrations, database checks, backups, and explicitly requested restores |
+See the root [skill role index](../../skills.md) for each skill's role, when to
+use it, and how the workflows fit together. Keep that single index current
+rather than duplicating its role table here.
 
 ## Using the skills
 
@@ -80,7 +73,9 @@ authorize implementation or require separate issues for every entry.
   [copilot-instructions.md](../copilot-instructions.md). Skills provide
   task-specific procedures, not a second copy of that guidance.
 - Update the relevant skill when routes, services, commands, or storage
-  contracts change.
+  contracts change, following the maintenance rule in
+  [copilot-instructions.md](../copilot-instructions.md). Update the
+  [role index](../../skills.md) when a role or the skill inventory changes.
 - Keep names identical to folder names and include a meaningful YAML
   `description` in every `SKILL.md`.
 - Do not add credentials, database dumps, uploaded images, or machine-specific
